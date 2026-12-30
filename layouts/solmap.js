@@ -33,6 +33,10 @@
     if (r.stats) h += '<section class="ms-sec ms-sec--results">' + head("The results") +
       '<dl class="ms-stats">' + r.stats.map(([v, k]) => '<div style="--v:100%"><dt>' + esc(v) + '</dt><i aria-hidden="true"></i><dd>' + esc(k) + "</dd></div>").join("") + "</dl></section>";
 
+    // The award, set like Trusting autonomy's (same markup as renderCase in world.js, styled in unified.css)
+    if (d.awards && d.awards.length) h += '<section class="case-awards"><h3 class="stop-title">Award</h3>' +
+      d.awards.map((w) => '<figure><img src="' + esc(w.src) + '" alt="' + esc(w.alt || w.caption) + '" loading="lazy"><figcaption>' + esc(w.caption) + "</figcaption></figure>").join("") + "</section>";
+
     return h + "</div>";
   };
 })();
