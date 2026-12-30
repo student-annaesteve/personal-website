@@ -242,7 +242,7 @@ window.PROJECTS = [
     link: "https://solmap-nu.vercel.app/",
     linkLabel: "Open SolMap",
     awards: [
-      { src: "images/solmap/award-best-performance.jpg", caption: "Best Performance Overall · Nrth 2027 Startup Pass · 18 of 117 teams", alt: "The six members of the SolMap team in front of the NASA Space Apps Toronto backdrop" },
+      { src: "images/solmap/award-best-performance.jpg", caption: "Best Performance Overall winning Nrth 2027 Startup Pass (18 of 117 teams)", alt: "The six members of the SolMap team in front of the NASA Space Apps Toronto backdrop" },
     ],
   },
 ];
